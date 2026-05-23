@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/fitcheck-prototype-v2.html" }
+  ]
+}
