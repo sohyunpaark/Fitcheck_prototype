@@ -1,7 +1,9 @@
 # FitCheck 프로젝트
 
 > AI 기반 디지털 헬스 스타트업 아이디어 시장 검증 서비스  
-> 마지막 업데이트: 2026-05-22
+> 마지막 업데이트: 2026-05-23
+
+**🚀 라이브 데모: [https://fitcheck-prototype.vercel.app](https://fitcheck-prototype.vercel.app)**
 
 ---
 
